@@ -1,8 +1,8 @@
 cask "ame" do
   arch arm: "arm64"
 
-  version "1.0.0"
-  sha256 "9e68c6a81cc11c53186871fd8dfc43c08e687f81dfeb2884c73de6e7f8566af5"
+  version "1.1.0"
+  sha256 "9eaf126761112406522c98bb5e51c3325562a2ea7059f2fec728698c42d509b2"
 
   url "https://github.com/amesh-dev/A.ME/releases/download/v#{version}/A.ME-#{version}-#{arch}.dmg",
       verified: "github.com/amesh-dev/A.ME/"
