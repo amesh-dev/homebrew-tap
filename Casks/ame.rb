@@ -1,8 +1,9 @@
 cask "ame" do
-  arch arm: "arm64"
+  arch arm: "arm64", intel: "x64"
 
-  version "1.1.0"
-  sha256 "9eaf126761112406522c98bb5e51c3325562a2ea7059f2fec728698c42d509b2"
+  version "1.2.0"
+  sha256 arm:   "301467a991e4333eeb6a53b82f29815f3a0fecbfe17b06538804614484b3b5b1",
+         intel: "7c22c0643fb1ff163036720e9e00f8c858231c213eb916bce0355481a649df33"
 
   url "https://github.com/amesh-dev/A.ME/releases/download/v#{version}/A.ME-#{version}-#{arch}.dmg",
       verified: "github.com/amesh-dev/A.ME/"
@@ -15,7 +16,6 @@ cask "ame" do
     strategy :github_latest
   end
 
-  depends_on arch: :arm64
   depends_on macos: ">= :sonoma"
 
   app "A.ME.app"
